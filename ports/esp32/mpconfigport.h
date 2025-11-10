@@ -391,3 +391,11 @@ void boardctrl_startup(void);
 #ifndef MICROPY_PY_STRING_TX_GIL_THRESHOLD
 #define MICROPY_PY_STRING_TX_GIL_THRESHOLD  (20)
 #endif
+
+
+#include "genhdr/mpversion.h"
+
+
+
+#define MICROPY_BANNER_NAME_AND_VERSION "LVGL (9.3.0) MicroPython (" MICROPY_VERSION_STRING ") Binding compiled on " MICROPY_BUILD_DATE
+
